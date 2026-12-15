@@ -1,5 +1,4 @@
-# Reto Semanal - Semana 13
-## Resiliencia y Control de Errores
+# Resiliencia y Control de Errores
 
 ### Descripción
 Este proyecto consiste en desarrollar un programa en Python que simula un menú de búsqueda de una Pokédex. Su objetivo principal es aplicar el manejo de excepciones y el control de errores para evitar que el programa se interrumpa ante entradas incorrectas del usuario.
